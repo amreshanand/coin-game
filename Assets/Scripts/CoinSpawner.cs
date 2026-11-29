@@ -5,7 +5,7 @@ public class CoinSpawner : MonoBehaviour
 {
     [Header("Spawn Settings")]
     public GameObject coinPrefab;
-    public float spawnInterval = 1.2f;
+    public float spawnInterval = 1.1f;
     public float xRange = 7.5f;
     public float spawnY = 6.0f;
     public float initialDelay = 1.5f;
@@ -24,7 +24,13 @@ public class CoinSpawner : MonoBehaviour
             if (GameManager.Instance != null && GameManager.Instance.isGameOver)
                 yield break;
 
-            yield return new WaitForSeconds(spawnInterval);
+            float currentInterval = spawnInterval;
+            if (GameManager.Instance != null)
+            {
+                currentInterval = Mathf.Max(0.55f, spawnInterval - (GameManager.Instance.score * 0.012f));
+            }
+
+            yield return new WaitForSeconds(currentInterval);
 
             if (GameManager.Instance != null && GameManager.Instance.isGameOver)
                 yield break;
@@ -40,6 +46,36 @@ public class CoinSpawner : MonoBehaviour
         float randomX = Random.Range(-xRange, xRange);
         Vector3 spawnPosition = new Vector3(randomX, spawnY, 0f);
 
-        Instantiate(coinPrefab, spawnPosition, Quaternion.identity);
+        GameObject newCoinObj = Instantiate(coinPrefab, spawnPosition, Quaternion.identity);
+        Coin coinScript = newCoinObj.GetComponent<Coin>();
+
+        if (coinScript != null)
+        {
+            float roll = Random.value;
+            if (roll < 0.40f)
+            {
+                coinScript.SetType(CoinType.Yellow);
+            }
+            else if (roll < 0.60f)
+            {
+                coinScript.SetType(CoinType.White);
+            }
+            else if (roll < 0.75f)
+            {
+                coinScript.SetType(CoinType.Green);
+            }
+            else if (roll < 0.85f)
+            {
+                coinScript.SetType(CoinType.Red);
+            }
+            else if (roll < 0.95f)
+            {
+                coinScript.SetType(CoinType.Bomb);
+            }
+            else
+            {
+                coinScript.SetType(CoinType.Heart);
+            }
+        }
     }
 }

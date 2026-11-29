@@ -68,10 +68,10 @@ MonoBehaviour:
       - rid: 7672061224604663819
       - rid: 7672061224604663820
       - rid: 7672061224604663821
-      - rid: 6339476826193395714
-      - rid: 6339476826193395715
-      - rid: 6339476826193395716
-      - rid: 6339476826193395717
+      - rid: 6339476857016549376
+      - rid: 6339476857016549377
+      - rid: 6339476857016549378
+      - rid: 6339476857016549379
     m_RuntimeSettings:
       m_List: []
   m_AssetVersion: 11
@@ -133,13 +133,13 @@ MonoBehaviour:
           - {r: 0.5, g: 0, b: 0.5, a: 1}
           - {r: 0.5, g: 0.5, b: 0.5, a: 1}
           - {r: 0, g: 0, b: 1, a: 1}
-    - rid: 6339476826193395714
+    - rid: 6339476857016549376
       type: {class: MipGenRenderPipelineRuntimeResources, ns: UnityEngine.Rendering, asm: Unity.RenderPipelines.Universal.Runtime}
       data:
         m_ColorPyramidPS: {fileID: 4800000, guid: 63b92baba208e314c8fdebe52ca0cc34, type: 3}
         m_ColorPyramidCS: {fileID: 7200000, guid: 28969cfddd9ef3f4e94b971690146a4f, type: 3}
         m_DepthPyramidCS: {fileID: 7200000, guid: 90a204702cd44e54cac7ed4fc6e5d86b, type: 3}
-    - rid: 6339476826193395715
+    - rid: 6339476857016549377
       type: {class: UniversalRenderPipelineFilmGrainResources, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.Runtime}
       data:
         m_Textures:
@@ -154,13 +154,13 @@ MonoBehaviour:
         - {fileID: 2800000, guid: fd2fd78b392986e42a12df2177d3b89c, type: 3}
         - {fileID: 2800000, guid: 5cdee82a77d13994f83b8fdabed7c301, type: 3}
         m_Version: 0
-    - rid: 6339476826193395716
+    - rid: 6339476857016549378
       type: {class: ScreenSpaceReflectionPersistentResources, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.Runtime}
       data:
         m_Shader: {fileID: 4800000, guid: 7b3e6785f5f6b634794df3a85a2a35da, type: 3}
         m_BlitShader: {fileID: 4800000, guid: 815c625bb9d4fe240a4ccf42ca3899cb, type: 3}
         m_Version: 0
-    - rid: 6339476826193395717
+    - rid: 6339476857016549379
       type: {class: AlphaUpscaler/RuntimeResources, ns: UnityEngine.Rendering, asm: Unity.RenderPipelines.Core.Runtime}
       data:
         m_AlphaUpscaleCS: {fileID: 7200000, guid: f10c23179af641eea368ee165b2e97cf, type: 3}
